@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -14,3 +15,7 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+=======
+# Draz-App
+A modern Daraz-inspired E-commerce web application built using React and styled with Tailwind CSS.  This project demonstrates dynamic product rendering, search functionality, smooth scrolling behavior, and global state management using React Context API.
+>>>>>>> cbe15daf152958507a51da4b823beca01f6d8b7c

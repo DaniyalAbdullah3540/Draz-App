@@ -253,5 +253,3 @@ export const NAV_ITEMS = [
 export const ZERO = 0;
 export const PREVIOUS = -1;
 export const NEXT = 1;
-export const TITLE_CLASSES = "text-[22px] ml-6 text-[#424242] mt-6";
-export const PRODUCT_DIV_CLASSES = "grid grid-cols-2 md:grid-cols-4 gap-4 p-6 bg-white mx-6 rounded";

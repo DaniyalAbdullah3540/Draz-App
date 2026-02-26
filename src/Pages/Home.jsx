@@ -6,7 +6,9 @@ import banner2 from "../assets/images/banner2.png";
 import banner3 from "../assets/images/banner3.png";
 import banner4 from "../assets/images/banner4.png";
 import banner5 from "../assets/images/banner5.png";
-import { NEXT, PREVIOUS, TITLE_CLASSES, ZERO, PRODUCT_DIV_CLASSES } from "../constant/constant";
+import { NEXT, PREVIOUS, ZERO,  } from "../constant/constant";
+
+
 
 const Home = ({ searchTerm, scrollToProducts, setScrollToProducts }) => {
   const [current, setCurrent] = useState(0);
@@ -87,8 +89,8 @@ const Home = ({ searchTerm, scrollToProducts, setScrollToProducts }) => {
         {/* Flash Sale */}
         {filteredFlashSale.length > ZERO && (
           <>
-            <p className={TITLE_CLASSES}>Flash Sale</p>
-            <div className={PRODUCT_DIV_CLASSES}>
+            <p className="title">Flash Sale</p>
+            <div className="product-grid ">
               {filteredFlashSale.map((product) => (
                 <ProductCard key={product.id} product={product} />
               ))}
@@ -98,8 +100,8 @@ const Home = ({ searchTerm, scrollToProducts, setScrollToProducts }) => {
         {/* New Arrivals */}
         {filteredNewArrivals.length > ZERO && (
           <>
-            <p className={TITLE_CLASSES}>New Arrivals</p>
-            <div className={PRODUCT_DIV_CLASSES}>
+            <p className="title">New Arrivals</p>
+            <div className="product-grid ">
               {filteredNewArrivals.map((product) => (
                 <ProductCard key={product.id} product={product} />
               ))}
@@ -109,10 +111,10 @@ const Home = ({ searchTerm, scrollToProducts, setScrollToProducts }) => {
         {/* For You Products */}
         {filteredForYou.length > ZERO && (
           <>
-            <p className={TITLE_CLASSES}>
+            <p className="title">
               For You Products
             </p>
-            <div className={PRODUCT_DIV_CLASSES}>
+            <div className="product-grid ">
               {filteredForYou.map((product) => (
                 <ProductCard key={product.id} product={product} />
               ))}

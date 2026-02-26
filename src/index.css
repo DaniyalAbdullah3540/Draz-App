@@ -4,3 +4,12 @@
 body {
   font-family: 'Inter', sans-serif;
 }
+@layer components {
+  .title {
+    @apply text-[22px] ml-6 text-[#424242] mt-6;
+  }
+
+  .product-grid {
+    @apply grid grid-cols-2 md:grid-cols-4 gap-4 p-6 bg-white mx-6 rounded;
+  }
+}
